@@ -11,7 +11,7 @@ SQL · Python · A/B Testing · Tableau · Power BI · Turning messy data into b
 ## 📂 Featured Projects
 
 **[Mobile Game A/B Test: Cookie Cats](https://github.com/elizabeth-li-pm/Mobile-Game-AB-Test-Analysis)**  
-End-to-end A/B test on 90,189 players: moving a progression gate from level 30 to level 40. Python (pandas, scipy, statsmodels). Checked sample ratio mismatch, ran chi-square tests with 95% confidence intervals, and sized the sample needed for power. Result: 7-day retention fell 0.82 pp (p = 0.0016, 95% CI -1.33 to -0.31 pp), so the recommendation is to keep the gate at level 30.
+Analyzed an A/B test on 90,189 players (public Kaggle dataset) in Python. Moving a progression gate from level 30 to 40 cut 7-day retention by 0.82 pp (p = 0.0016), so I recommended keeping it at level 30.
 
 **[Tech Industry Layoffs 2020–2025](https://github.com/elizabeth-li-pm/Tech-Layoffs-Analysis)**  
 End-to-end analysis of 2,400+ tech layoff events using Python, MySQL, and Tableau. Covers data cleaning, SQL business analysis, and interactive dashboards exploring industry trends, company patterns, and geographic distribution.
