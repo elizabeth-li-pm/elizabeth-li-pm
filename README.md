@@ -32,12 +32,6 @@ Ongoing problem sets from DataLemur and LeetCode: JOINs, window functions, subqu
 
 ---
 
-## 💼 Experience
-
-**Business Analyst Intern, Faithia App** (2026): Christian online education platform.
-
----
-
 ## 📬 Let's connect
 
 [LinkedIn](https://www.linkedin.com/in/elizabeth0001) · elizabethli.career@gmail.com
