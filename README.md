@@ -1,6 +1,6 @@
 # Hi, I'm Elizabeth 👋
 
-**Marketing Analytics / Business Analyst** · MS Marketing Analytics (STEM), Simon Business School, University of Rochester (Dec 2026)
+**Marketing Analytics** · MS Marketing Analytics (STEM), Simon Business School, University of Rochester (Dec 2026)
 
 SQL · Python · A/B Testing · Tableau · Power BI · Turning messy data into business decisions.
 
